@@ -1,0 +1,6 @@
+logs
+label_encoder_gender.pkl
+model.h5
+onehot_encoder_geo.pkl
+scaler.pkl
+requirements.txt
